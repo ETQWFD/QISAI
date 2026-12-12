@@ -1,6 +1,6 @@
 {
-  "version": "5.43",
-  "tag": "v5.43",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.43/QISAI_V5.43.apk",
-  "notes": "QISAI V5.43：公告升级为独立内容源 abyss/feed.json，支持公告与推广两类内容、同一条只弹一次；后台可远程投递，改内容不需要重新发版。"
+  "version": "5.44",
+  "tag": "v5.44",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.44/QISAI_V5.44.apk",
+  "notes": "QISAI V5.44：修复本地模型提示词模板（固定 <user>/<assistant>，停止词 </assistant>）；修复登录/注册卡住与云端对话恢复；DeepSeek 导入改为低内存解析并显示全量上传进度，上传完成后才允许使用。"
 }
