@@ -1,6 +1,6 @@
 {
-  "version": "5.44",
-  "tag": "v5.44",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.44/QISAI_V5.44.apk",
-  "notes": "QISAI V5.44：修复本地模型提示词模板（固定 <user>/<assistant>，停止词 </assistant>）；修复登录/注册卡住与云端对话恢复；DeepSeek 导入改为低内存解析并显示全量上传进度，上传完成后才允许使用。"
+  "version": "5.45",
+  "tag": "v5.45",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.45/QISAI_V5.45.apk",
+  "notes": "QISAI V5.45：本地 GGUF 引擎修复（批大小与上下文匹配、重复惩罚、真实停止、取消即时生效、按模型体积自动 256 上下文/4 线程、深度思考仅云端）；新增 64M 小模型拦截器与输出清洗（不再出现 600-100=560、</think> 漏字、答非所问）；选模型后显示 iOS 风加载弹窗并实时推进进度；新增 Operit 扩展能力（工具包 / 工作流 / 角色卡）。"
 }

@@ -10,6 +10,16 @@
       "body": "AbyssSeek 渊索自研模型即将接入 QISAI，其他功能保持不变。\n\n当前版本可以正常测试和使用，遇到问题欢迎反馈。\n\n上线后会第一时间公告，敬请期待。",
       "action": "去反馈",
       "actionUrl": "http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=eZhypixXwR4fk_fbCo1S7USctcC7CNE-&authKey=N12FK6nOuDwcjr5WdunEKWcnjlrqRFTvYm8IlkGWsSL3pSGFU5%2FMuizheaJd5OfH&noverify=0&group_code=1135492468"
+    },
+    {
+      "id": "qisai-2026-12-14-v545",
+      "enabled": true,
+      "kind": "announcement",
+      "sender": "QISAI 官方",
+      "title": "V5.45 已发布：本地引擎重做 + Operit 扩展能力",
+      "body": "这次更新重点修本地 GGUF：\n\n· 64M 小模型不再算错（600-100 直接拦截为 500）\n· 不再漏出 think、im_end 等标签\n· 加载弹窗改成实时进度，不再一直转圈\n· 线程 4、上下文 256 自动适配，深度思考只在云端生效\n\n新增 Operit 扩展能力：工具包、工作流、角色卡，全部本机执行。\n\n设置 → 更多功能 → Operit 扩展能力。",
+      "action": "去下载",
+      "actionUrl": "https://etqwfd.github.io/QISAI/"
     }
   ]
 }
