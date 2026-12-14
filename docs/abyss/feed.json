@@ -20,6 +20,16 @@
       "body": "这次更新重点修本地 GGUF：\n\n· 64M 小模型不再算错（600-100 直接拦截为 500）\n· 不再漏出 think、im_end 等标签\n· 加载弹窗改成实时进度，不再一直转圈\n· 线程 4、上下文 256 自动适配，深度思考只在云端生效\n\n新增 Operit 扩展能力：工具包、工作流、角色卡，全部本机执行。\n\n设置 → 更多功能 → Operit 扩展能力。",
       "action": "去下载",
       "actionUrl": "https://etqwfd.github.io/QISAI/"
+    },
+    {
+      "id": "qisai-2026-12-14-v546",
+      "enabled": true,
+      "kind": "announcement",
+      "sender": "AbyssSeek 渊索自研模型",
+      "title": "V5.46：生图走你自己的豆包/夸克，AI 能改电量读通话了",
+      "body": "这次更新四件事：\n\n· 设置 → 图片调用软件：选豆包或夸克，生图交给你的账户额度，面板能看到今日剩余图片/视频并可校准。\n· 设置 → 连接 Nightmare：图片长按就能送去 NERT 修图。\n· 设置 → 系统权限（Shizuku）：授权后 AI 可改电量、还原电量、读通话记录；有 Root 会先提示风险。\n· 修复：AI 叫不出你现在改的昵称、仍自称旧品牌；头像登录后不显示；发出去的图片删不掉；视频只抽 6 帧看不清。",
+      "action": "去更新",
+      "actionUrl": "https://etqwfd.github.io/QISAI/"
     }
   ]
 }
