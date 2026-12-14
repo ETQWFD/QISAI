@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-14-v549",
+   "id": "qisai-2026-12-14-v550",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "AbyssSeek 官方模型已放出下载（仅限个人使用）",
-   "body": "官方已给出 AbyssSeek 渊索模型下载，仅限个人使用。\n\n· 打开 设置 → 模型市场，最上面第一条就是 AbyssSeek-64M · F16（约 131MB，魔搭源）。\n· 点「下载」即可，下载完自动加载，不用再手动选文件。\n· 模型很小，加载后就能离线聊；它不会写代码、算不准大数，这类问题会由内置拦截器直接给准确结果。\n· 想自己拿文件：https://www.modelscope.cn/models/fufuchu/AbyssSeek/files\n\n本版同时改了：连接 Nightmare 改为对接 Nightmare Mobile（8820 端口 + 令牌）；本地引擎采样温度 0.55、重复惩罚 1.05、上下文 192、只拼最近一两轮，解决“一直思考不出字”和“作文答成英文名”。",
-   "action": "去下载",
-   "actionUrl": "https://www.modelscope.cn/models/fufuchu/AbyssSeek/files"
+   "title": "V5.50：MCP 现在真能调用了 + AI 提问卡换成豆包那种深色抽屉",
+   "body": "这次修的是你截图里那个问题：\n\n· 你在 设置 → MCP 服务 里启用的服务器（比如 MT · http://192.168.10.3:5080/mcp ），以前会被 64 个工具上限从末尾整段砍掉，所以 AI 才说“我没有 MCP 客户端”。现在先给 MCP 留槽位，另外加了一个 mcp_call 元工具：让 AI 先列出服务里的工具，再按名字执行。直接说“用 MT 生成一个文件”就行。\n· AI 提问卡换成豆包那套深色底部抽屉：黑底大圆角、问题当大标题、带编号的选项卡，点一下直接作答，选「其他」才展开输入框。\n· AbyssSeek-64M 官方模型仍可在模型市场第一条直接下载（仅限个人使用）。\n· 本地引擎：温度 0.55、重复惩罚 1.05、上下文 192、只拼最近一两轮。\n· 连接 Nightmare 对接的是 Nightmare Mobile（8820 + 令牌）。\n\n有问题继续反馈。",
+   "action": "去更新",
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.50"
   }
  ]
 }
