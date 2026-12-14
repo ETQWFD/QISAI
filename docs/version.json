@@ -1,8 +1,8 @@
 {
-  "version": "5.48",
-  "tag": "v5.48",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.48/QISAI_V5.48.apk",
-  "notes": "QISAI V5.48：Nightmare（噩梦移动）改为局域网真连接——同一 WiFi 扫描另一台手机的引擎端口（默认 8081），直连 /sdapi/v1/txt2img 出图、/sdapi/v1/img2img 修图，结果直接回到对话；连不上才退分享模式并如实标注。官网迁到 https://www.deepseekfeiwu.zh.kg/ 并开启强制 HTTPS；公告/更新改为 raw.githubusercontent → 自定义域名 → Pages 三级兜底。",
-  "sha256": "19a7e07411fe2964610abffcbd4cabb620467139ee348eab9596319eb5da1b0d",
-  "size": 198794192
+  "version": "5.49",
+  "tag": "v5.49",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.49/QISAI_V5.49.apk",
+  "notes": "QISAI V5.49：模型市场新增官方 AbyssSeek-64M（魔搭源，约 131MB，点下载即装、下载完自动加载，仅限个人使用）；「连接 Nightmare」改为对接别人的开源 App Nightmare Mobile（8820 端口 + Bearer 令牌 + /info 探活 + /sdapi/v1/txt2img 出图 + /run 修图），两台手机同 WiFi 可扫可直连；本地 GGUF 引擎采样温度 0.55、重复惩罚 1.05、上下文 192、每轮只拼最近一两轮（总量 180 内），修掉“一直思考不出字”“作文答成英文名”“引擎损坏”；损坏模型文件自动隔离并提示重下；API 与本地模型各自显示专属图标；公告只保留最新一条。",
+  "sha256": "1b9bd7df083ac676bef68909f5b701c12d77e7a9128847aa694dff4f74d19894",
+  "size": 198521361
 }
