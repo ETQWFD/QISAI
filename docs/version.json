@@ -3,6 +3,6 @@
   "tag": "v5.46",
   "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.46/QISAI_V5.46.apk",
   "notes": "QISAI V5.46：新增「图片调用软件」——生图交给已登录的豆包/夸克账户，自带今日图片/视频额度看板与校准；新增「连接 Nightmare（NERT 修图）」；新增「系统权限（Shizuku/Root）」——AI 可改电量、还原电量、读通话记录，检测到 Root 会提示风险；修复 AI 叫不出当前昵称、仍自称旧品牌；修复头像登录后不显示；图片消息支持撤回/删除；视频改为按时长抽 9~12 帧并带时间轴。",
-  "sha256": "f4c6579a41d2e1937213db431397a972ffad0676802bfccf2bf9eb9d30ff9409",
-  "size": 198501149
+  "sha256": "62d6f108a2f4b42568babd5c4cc595f31540d6501be7af894ab933d9911e5168",
+  "size": 198501057
 }
