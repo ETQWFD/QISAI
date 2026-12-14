@@ -1,8 +1,8 @@
 {
-  "version": "5.50",
-  "tag": "v5.50",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.50/QISAI_V5.50.apk",
-  "notes": "QISAI V5.50：修好「连了 MCP 却调不到」——MCP 工具不再被 64 个工具上限裁掉，并新增 mcp_call 元工具（列工具 / 按名执行），AI 可直接用你配置的 MCP 服务；AI 提问卡改成豆包式深色底部抽屉（黑底大圆角 + 编号选项 + 其他输入）；AbyssSeek-64M 官方模型可在模型市场直接下载并自动加载（仅限个人使用）；本地引擎温度 0.55 / 重复惩罚 1.05 / 上下文 192 / 只拼最近一两轮；连接 Nightmare 对接 Nightmare Mobile（8820 + 令牌）。",
-  "sha256": "256ebc8aa509e62370b02e4305540d923e861721899df9c941aa7da89a295ec0",
-  "size": 198524021
+  "version": "5.51",
+  "tag": "v5.51",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.51/QISAI_V5.51.apk",
+  "notes": "QISAI V5.51：AbyssSeek 换成官方图标（深蓝光柱漩涡），模型市场里一眼区分；其余沿用 V5.50 —— MCP 真实可调用（mcp_call + 槽位保留）、豆包式深色 AI 提问卡、AbyssSeek-64M 一键下载并自动加载（仅限个人使用）、本地引擎 0.55/1.05/192 与滑窗、Nightmare Mobile（8820 + 令牌）对接。",
+  "sha256": "17ddd6c91c704f165993b023496471b8c153eba0c17bc227235252287bdcec55",
+  "size": 198608825
 }

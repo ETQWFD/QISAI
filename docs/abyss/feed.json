@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-14-v550",
+   "id": "qisai-2026-12-15-v551",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "V5.50：MCP 现在真能调用了 + AI 提问卡换成豆包那种深色抽屉",
-   "body": "这次修的是你截图里那个问题：\n\n· 你在 设置 → MCP 服务 里启用的服务器（比如 MT · http://192.168.10.3:5080/mcp ），以前会被 64 个工具上限从末尾整段砍掉，所以 AI 才说“我没有 MCP 客户端”。现在先给 MCP 留槽位，另外加了一个 mcp_call 元工具：让 AI 先列出服务里的工具，再按名字执行。直接说“用 MT 生成一个文件”就行。\n· AI 提问卡换成豆包那套深色底部抽屉：黑底大圆角、问题当大标题、带编号的选项卡，点一下直接作答，选「其他」才展开输入框。\n· AbyssSeek-64M 官方模型仍可在模型市场第一条直接下载（仅限个人使用）。\n· 本地引擎：温度 0.55、重复惩罚 1.05、上下文 192、只拼最近一两轮。\n· 连接 Nightmare 对接的是 Nightmare Mobile（8820 + 令牌）。\n\n有问题继续反馈。",
+   "title": "V5.51：AbyssSeek 换上官方的那个图标",
+   "body": "模型市场里的 AbyssSeek-64M 现在用的是官方图标（深蓝底、光柱落进漩涡那枚），和别的模型一眼就能分开。\n\n这一版同时包含：\n· MCP 真的能调用：mcp_call 元工具 + 工具槽位保留，AI 不再说“我没有 MCP 客户端”。\n· AI 提问卡是豆包那种深色底部抽屉，点一下选项就直接作答。\n· 本地引擎 温度 0.55 / 重复惩罚 1.05 / 上下文 192 / 只拼最近一两轮。\n· 连接 Nightmare 对接 Nightmare Mobile（8820 + 令牌）。",
    "action": "去更新",
-   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.50"
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.51"
   }
  ]
 }
