@@ -1,8 +1,8 @@
 {
-  "version": "5.47",
-  "tag": "v5.47",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.47/QISAI_V5.47.apk",
-  "notes": "QISAI V5.47：连接 Nightmare 变成真连接（扫本机图像服务端口直连 + 作者仓库版本握手；扫不到就如实标分享模式），可填直连地址；豆包/夸克打开回来自动读屏取今日额度，出图后自动从相册把成品收回对话；额度为 0 时弹窗询问是否切免费通道，取消则回“今日额度已用完，明天再试”；新增对话内视频生成；公告与更新改为 raw.githubusercontent 主源 + 自定义域名 + Pages 三级兜底。",
-  "sha256": "c7f9b1f055d2a251800f43e9384f4eb4ce91de3c1fb7b7e3f7bd84e4dd108568",
+  "version": "5.48",
+  "tag": "v5.48",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.48/QISAI_V5.48.apk",
+  "notes": "QISAI V5.48：Nightmare（噩梦移动）改为局域网真连接——同一 WiFi 扫描另一台手机的引擎端口（默认 8081），直连 /sdapi/v1/txt2img 出图、/sdapi/v1/img2img 修图，结果直接回到对话；连不上才退分享模式并如实标注。官网迁到 https://www.deepseekfeiwu.zh.kg/ 并开启强制 HTTPS；公告/更新改为 raw.githubusercontent → 自定义域名 → Pages 三级兜底。",
+  "sha256": "19a7e07411fe2964610abffcbd4cabb620467139ee348eab9596319eb5da1b0d",
   "size": 198794192
 }

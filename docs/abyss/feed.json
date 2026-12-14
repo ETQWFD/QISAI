@@ -2,6 +2,16 @@
  "version": 1,
  "items": [
   {
+   "id": "qisai-2026-12-14-v548",
+   "enabled": true,
+   "kind": "announcement",
+   "sender": "AbyssSeek 渊索自研模型",
+   "title": "V5.48：噩梦移动改成局域网真连接，官网换域名了",
+   "body": "这次重点是把「连接 Nightmare」做成真的：\n\n· 噩梦移动是别人写的本地修图 App，它开引擎时会开一个 HTTP 端口（默认 8081）。\n· 设置 → 连接 Nightmare → 扫描局域网：同一 WiFi 下自动找到另一台手机上的它，扫到即直连。\n· 之后在聊天里说「用噩梦移动画一只猫」就直接出图；给图片路径就按修图走（img2img）。\n· 连不上接口时仍走分享模式，界面会明写是哪种，不假装。\n· 官网已迁到 www.deepseekfeiwu.zh.kg，并开启强制 HTTPS。\n\n有问题继续反馈。",
+   "action": "去下载",
+   "actionUrl": "https://www.deepseekfeiwu.zh.kg/"
+  },
+  {
    "id": "qisai-2026-12-14-v547",
    "enabled": true,
    "kind": "announcement",
