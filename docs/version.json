@@ -1,8 +1,8 @@
 {
-  "version": "5.53",
-  "tag": "v5.53",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.53/QISAI_V5.53.apk",
-  "notes": "QISAI V5.53：选择本地模型不再“点了就闪退”——加载前做风险预检（32 位机 + 大模型、内存不足先提示），新增安全模式加载，≥320MB 模型在 32 位机上直接拦在前端不进 native；崩溃日志改 commit 同步落盘，并在下次启动自动补写剪贴板；加载弹窗圆环改成真实进度环，不再空转；视频抽帧每帧立刻缩到 480px，4K 视频也不 OOM；设置页「Operit 扩展能力」「MCP 服务」上移到第一屏。",
-  "sha256": "9db7b905ac1e3d281d307a67d3dd6ef21a1713c4ae294da5ef45d2cc4ab33045",
-  "size": 198616901
+  "version": "5.54",
+  "tag": "v5.54",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.54/QISAI_V5.54.apk",
+  "notes": "QISAI V5.54：官方实测 AbyssSeek-64M 文件正常（桌面 llama.cpp 可加载并回话），崩溃出在 App 加载路径——已把上下文改为不超过模型训练值 192、加载线程栈提到 8MB、新增“加载标记”，native 崩溃后下次启动会自动补一条可粘贴日志；AbyssSeek 下载入口按官方要求暂时关闭，点击提示正在修复。",
+  "sha256": "ab0e239fe26e41b812b32ac2ad3fcfd68c143317b22d1e1d109024a9a57d75d8",
+  "size": 198618217
 }
