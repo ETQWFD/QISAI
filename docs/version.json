@@ -1,8 +1,8 @@
 {
-  "version": "5.54",
-  "tag": "v5.54",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.54/QISAI_V5.54.apk",
-  "notes": "QISAI V5.54：官方实测 AbyssSeek-64M 文件正常（桌面 llama.cpp 可加载并回话），崩溃出在 App 加载路径——已把上下文改为不超过模型训练值 192、加载线程栈提到 8MB、新增“加载标记”，native 崩溃后下次启动会自动补一条可粘贴日志；AbyssSeek 下载入口按官方要求暂时关闭，点击提示正在修复。",
-  "sha256": "ab0e239fe26e41b812b32ac2ad3fcfd68c143317b22d1e1d109024a9a57d75d8",
-  "size": 198618217
+  "version": "5.55",
+  "tag": "v5.55",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.55/QISAI_V5.55.apk",
+  "notes": "QISAI V5.55：32 位不再一刀切拒绝大模型——硬拦截改为按设备可用内存实时计算（55%、32 位上限 1.35GB），320MB～700MB 给「继续加载」，≥700MB 走「安全模式加载」；加载失败自动降级重试 ctx 512 → 256 → 128 单线程。你的日志里 AbyssSeek 已能正常加载（ctx 自动钳到 192），被拒的是 Qwen2.5-0.5B（491MB），本版已放行。",
+  "sha256": "8ac220c6fe6419bfffb302c81a85a6acf7c35d525534b57942355b89e1e8d810",
+  "size": 198618677
 }
