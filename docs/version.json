@@ -3,6 +3,6 @@
   "tag": "v5.53",
   "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.53/QISAI_V5.53.apk",
   "notes": "QISAI V5.53：选择本地模型不再“点了就闪退”——加载前做风险预检（32 位机 + 大模型、内存不足先提示），新增安全模式加载，≥320MB 模型在 32 位机上直接拦在前端不进 native；崩溃日志改 commit 同步落盘，并在下次启动自动补写剪贴板；加载弹窗圆环改成真实进度环，不再空转；视频抽帧每帧立刻缩到 480px，4K 视频也不 OOM；设置页「Operit 扩展能力」「MCP 服务」上移到第一屏。",
-  "sha256": "040df4227cba4efdc28e76a17ebfd3bf21e19f28856ff9aa19b46bd84eb9a646",
-  "size": 198616493
+  "sha256": "9db7b905ac1e3d281d307a67d3dd6ef21a1713c4ae294da5ef45d2cc4ab33045",
+  "size": 198616901
 }
