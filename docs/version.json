@@ -1,8 +1,8 @@
 {
-  "version": "5.55",
-  "tag": "v5.55",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.55/QISAI_V5.55.apk",
-  "notes": "QISAI V5.55：32 位不再一刀切拒绝大模型——硬拦截改为按设备可用内存实时计算（55%、32 位上限 1.35GB），320MB～700MB 给「继续加载」，≥700MB 走「安全模式加载」；加载失败自动降级重试 ctx 512 → 256 → 128 单线程。你的日志里 AbyssSeek 已能正常加载（ctx 自动钳到 192），被拒的是 Qwen2.5-0.5B（491MB），本版已放行。",
-  "sha256": "8ac220c6fe6419bfffb302c81a85a6acf7c35d525534b57942355b89e1e8d810",
-  "size": 198618677
+  "version": "5.56",
+  "tag": "v5.56",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.56/QISAI_V5.56.apk",
+  "notes": "QISAI V5.56：修复图片生成不可用——图片调用软件选豆包/夸克后若对方 App 没出图，不再空等 5 分多钟，60s/45s 内自动回退到用户配置的图片接口或内置免费通道；32 位设备生图长边上限 2048 避免 OOM，兼容更多图片接口返回格式与相对 URL。",
+  "sha256": "9495da1eb9afd7b9427a9166e2f5e369d1927f2112bc2da0832458c6cb67ced3",
+  "size": 198618881
 }
