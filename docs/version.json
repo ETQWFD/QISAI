@@ -1,8 +1,8 @@
 {
-  "version": "5.56",
-  "tag": "v5.56",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.56/QISAI_V5.56.apk",
-  "notes": "QISAI V5.56：修复图片生成不可用——图片调用软件选豆包/夸克后若对方 App 没出图，不再空等 5 分多钟，60s/45s 内自动回退到用户配置的图片接口或内置免费通道；32 位设备生图长边上限 2048 避免 OOM，兼容更多图片接口返回格式与相对 URL。",
-  "sha256": "9495da1eb9afd7b9427a9166e2f5e369d1927f2112bc2da0832458c6cb67ced3",
-  "size": 198618881
+  "version": "5.57",
+  "tag": "v5.57",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.57/QISAI_V5.57.apk",
+  "notes": "QISAI V5.57：下线内置免费生图 API（Flux）与豆包/夸克转发选项——生图只调用用户自己在「设置 → 生图接口」配置的服务器接口，并真实取回图片；未配置时明确提示去填写，接口报错直接返回真实原因，不再回退免费通道。",
+  "sha256": "0231e103f198866feb6acf1d40d4580da481d89e409fb2d1e8333ce809131d69",
+  "size": 198616921
 }
