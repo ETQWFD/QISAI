@@ -1,8 +1,8 @@
 {
-  "version": "5.59",
-  "tag": "v5.59",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.59/QISAI_V5.59.apk",
-  "notes": "QISAI V5.59：修复任务完成后仍卡在「正在处理」与发送按钮不回弹的问题（流光收尾兜底 + done/error 的 finally 解锁 + 处理态看门狗 + 引擎僵死会话清理）；系统提示词首尾双注入语言规则，AI 输出必须 100% 使用界面所选语言、不再中英混杂。",
-  "sha256": "dfd7c797673f3ce309490e1ee95a747955c2aa16d73b4fd30bc989fca6b21b15",
-  "size": 198639609
+  "version": "5.60",
+  "tag": "v5.60",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.60/QISAI_V5.60.apk",
+  "notes": "QISAI V5.60：修复 AI 头像方形图标盖在圆形底上未铺满的问题（椭圆裁切 + CENTER_CROP）；语言列表收敛为 26 种常用语言并补齐核心界面翻译，非中文界面缺译条目自动回退英文；AI 输出语言强制跟随界面语言。",
+  "sha256": "e671d7287f16c1bbee8b671d26d77026b52a7cba39aa670ef6cccc51fd9aebd5",
+  "size": 198654057
 }

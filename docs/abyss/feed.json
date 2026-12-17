@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-17-v559",
+   "id": "qisai-2026-12-17-v560",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "V5.59：修复完成后卡在「正在处理」· AI 输出语言全程锁定",
-   "body": "本次修复：\n\n· 任务已完成却一直显示「QISAI 正在处理…」、发送按钮不回弹——流光收尾兜底 + done/error 用 finally 解锁 + 处理态看门狗 + 引擎僵死会话清理。\n· AI 回复语言：系统提示词首尾双注入最高优先级语言规则，整条回复 100% 使用你选的界面语言，不再中英文混着输出。",
+   "title": "V5.60：AI 圆形头像修复 · 语言收敛 26 种并补齐翻译",
+   "body": "本次更新：\n\n· AI 头像改为椭圆裁切铺满圆形，不再露方形图标边角。\n· 语言列表按你的要求收敛为 26 种常用语言，新增 12 种语言核心界面翻译，非中文界面缺译自动回退英文；AI 输出仍强制跟随界面语言。",
    "action": "去更新",
-   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.59"
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.60"
   }
  ]
 }
