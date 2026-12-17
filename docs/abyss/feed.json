@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-16-v557",
+   "id": "qisai-2026-12-17-v558",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "V5.57：生图只走你自己的接口，免费通道和豆包/夸克选项已下线",
-   "body": "按你的要求：\n\n· 内置免费生图 API（免密钥 Flux / pollinations）彻底去掉，不再发任何免费请求。\n· 设置页「图片调用软件」（豆包 / 夸克）卡片删除，生图不再转发到这两个 App。\n· 生图只走你在 设置 → 生图接口 填写的服务器：真实请求 /v1/images/generations（或 sdapi/txt2img），取回 url/b64 图片。\n· 没填接口时明确提示去填 Base URL、API Key、模型名；接口报错直接显示真实原因。\n· 视频关键画面生成同样不再回退免费生图。",
+   "title": "V5.58：豆包式提问卡自动跟随主题 · 拍题分题题号卡 · 60 种语言",
+   "body": "本次更新：\n\n· AI 提问弹窗照豆包重做：粗体标题+编号选项（粗体标题/灰色副标题）+底部「自定义描述…」输入条，明暗主题自动跟随。\n· 拍题答疑：真实识别图片多道题，显示「共识别并解决了 N 道题」+ 题号圆片切换，逐题显示「N# 💡 解答」。\n· 修复主题无法切换：附件弹窗、确认弹窗、系统权限页、生图接口页等统一跟随主题。\n· 语言扩到 60 种，AI 回复语言跟随界面语言。",
    "action": "去更新",
-   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.57"
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.58"
   }
  ]
 }

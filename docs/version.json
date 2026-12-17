@@ -1,8 +1,8 @@
 {
-  "version": "5.57",
-  "tag": "v5.57",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.57/QISAI_V5.57.apk",
-  "notes": "QISAI V5.57：下线内置免费生图 API（Flux）与豆包/夸克转发选项——生图只调用用户自己在「设置 → 生图接口」配置的服务器接口，并真实取回图片；未配置时明确提示去填写，接口报错直接返回真实原因，不再回退免费通道。",
-  "sha256": "0231e103f198866feb6acf1d40d4580da481d89e409fb2d1e8333ce809131d69",
-  "size": 198616921
+  "version": "5.58",
+  "tag": "v5.58",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.58/QISAI_V5.58.apk",
+  "notes": "QISAI V5.58：AI 提问弹窗仿豆包重做并自动跟随明暗主题；拍题答疑升级为「共识别并解决了 N 道题」题号圆片切换卡、逐题给出解答；修复多处硬编码浅色导致主题无法切换的问题；语言扩展到 60 种，AI 输出语言跟随界面语言。",
+  "sha256": "6d18f0aecc5f76f8e2fddcf2b14f9407ea438ae87c65a5909f171f13ed4f3a01",
+  "size": 198638553
 }
