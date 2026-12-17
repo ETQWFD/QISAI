@@ -1,8 +1,8 @@
 {
-  "version": "5.60",
-  "tag": "v5.60",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.60/QISAI_V5.60.apk",
-  "notes": "QISAI V5.60：修复 AI 头像方形图标盖在圆形底上未铺满的问题（椭圆裁切 + CENTER_CROP）；语言列表收敛为 26 种常用语言并补齐核心界面翻译，非中文界面缺译条目自动回退英文；AI 输出语言强制跟随界面语言。",
-  "sha256": "e671d7287f16c1bbee8b671d26d77026b52a7cba39aa670ef6cccc51fd9aebd5",
-  "size": 198654057
+  "version": "5.61",
+  "tag": "v5.61",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.61/QISAI_V5.61.apk",
+  "notes": "QISAI V5.61：新增内置英译词典与视图树自动替换，非中文界面下设置页/弹窗里遗留的硬编码中文自动显示为英文，不再中英混杂；语言列表只显示母语名称。",
+  "sha256": "f560da1a3dc9a5d080980c2d360fc3fd8ff3b75f87082f4f2bf20c0282105c2d",
+  "size": 198657432
 }
