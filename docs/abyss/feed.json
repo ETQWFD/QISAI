@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-17-v558",
+   "id": "qisai-2026-12-17-v559",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "V5.58：豆包式提问卡自动跟随主题 · 拍题分题题号卡 · 60 种语言",
-   "body": "本次更新：\n\n· AI 提问弹窗照豆包重做：粗体标题+编号选项（粗体标题/灰色副标题）+底部「自定义描述…」输入条，明暗主题自动跟随。\n· 拍题答疑：真实识别图片多道题，显示「共识别并解决了 N 道题」+ 题号圆片切换，逐题显示「N# 💡 解答」。\n· 修复主题无法切换：附件弹窗、确认弹窗、系统权限页、生图接口页等统一跟随主题。\n· 语言扩到 60 种，AI 回复语言跟随界面语言。",
+   "title": "V5.59：修复完成后卡在「正在处理」· AI 输出语言全程锁定",
+   "body": "本次修复：\n\n· 任务已完成却一直显示「QISAI 正在处理…」、发送按钮不回弹——流光收尾兜底 + done/error 用 finally 解锁 + 处理态看门狗 + 引擎僵死会话清理。\n· AI 回复语言：系统提示词首尾双注入最高优先级语言规则，整条回复 100% 使用你选的界面语言，不再中英文混着输出。",
    "action": "去更新",
-   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.58"
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.59"
   }
  ]
 }

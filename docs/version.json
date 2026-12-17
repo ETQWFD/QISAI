@@ -1,8 +1,8 @@
 {
-  "version": "5.58",
-  "tag": "v5.58",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.58/QISAI_V5.58.apk",
-  "notes": "QISAI V5.58：AI 提问弹窗仿豆包重做并自动跟随明暗主题；拍题答疑升级为「共识别并解决了 N 道题」题号圆片切换卡、逐题给出解答；修复多处硬编码浅色导致主题无法切换的问题；语言扩展到 60 种，AI 输出语言跟随界面语言。",
-  "sha256": "6d18f0aecc5f76f8e2fddcf2b14f9407ea438ae87c65a5909f171f13ed4f3a01",
-  "size": 198638553
+  "version": "5.59",
+  "tag": "v5.59",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.59/QISAI_V5.59.apk",
+  "notes": "QISAI V5.59：修复任务完成后仍卡在「正在处理」与发送按钮不回弹的问题（流光收尾兜底 + done/error 的 finally 解锁 + 处理态看门狗 + 引擎僵死会话清理）；系统提示词首尾双注入语言规则，AI 输出必须 100% 使用界面所选语言、不再中英混杂。",
+  "sha256": "dfd7c797673f3ce309490e1ee95a747955c2aa16d73b4fd30bc989fca6b21b15",
+  "size": 198639609
 }
