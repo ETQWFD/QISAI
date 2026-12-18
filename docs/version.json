@@ -1,8 +1,8 @@
 {
-  "version": "5.62",
-  "tag": "v5.62",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.62/QISAI_V5.62.apk",
-  "notes": "QISAI V5.62：接入渊索 AbyssSeek-201M-v4c，官方下载入口重新开放；修复自研模型因自定义架构名 abyssseek 导致加载必失败的问题，并让提示词自动适配模型训练格式（<|user|><|no_think|>…），不再答非所问。",
-  "sha256": "0f31a0f6e065f7fb22a77d0f3c97fc862c6fb3a64fe1803bbd6a6aba47150d1c",
-  "size": 194141936
+  "version": "5.63",
+  "tag": "v5.63",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.63/QISAI_V5.63.apk",
+  "notes": "QISAI V5.63：模型市场移除已下线的旧模型 AbyssSeek-64M（官方仓库文件已删除），只保留当前在售的 AbyssSeek-201M-v4c，下载入口保持开放。",
+  "sha256": "f35372bcbcf5959002f1479fb58466b3719317698d542650e8586e01ed97b4e2",
+  "size": 194141736
 }

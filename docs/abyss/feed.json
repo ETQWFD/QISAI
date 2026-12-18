@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-18-v562",
+   "id": "qisai-2026-12-18-v563",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "V5.62：AbyssSeek-201M-v4c 已接入 · 官方下载入口重新开放",
-   "body": "本次更新：\n\n· 模型市场置顶 AbyssSeek-201M-v4c（约 388MB），官方下载入口已重新开放，可直接下载并使用。\n· 修复自研模型加载必失败：GGUF 头部架构名为自定义的 abyssseek，现加载前自动改写为等价架构，权重不动、大小不变。\n· 提示词自动适配模型训练格式（<|user|><|no_think|>…<|end|><|assistant|>），不再答非所问；同时认 <|end|> 等停止符。\n· 旧版 AbyssSeek-64M 保留为「旧版」条目。",
+   "title": "V5.63：旧版 64M 已下线 · 只保留 AbyssSeek-201M-v4c",
+   "body": "本次更新：\n\n· 官方仓库里 AbyssSeek-64M 的文件已删除（直链 404），模型市场同步移除该条目，避免点到失效下载。\n· 「魔搭 · 官方」现在只有 AbyssSeek-201M-v4c（约 388MB），置顶、可直接下载使用。",
    "action": "去更新",
-   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.62"
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.63"
   }
  ]
 }
