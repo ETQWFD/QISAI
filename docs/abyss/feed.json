@@ -2,14 +2,14 @@
  "version": 1,
  "items": [
   {
-   "id": "qisai-2026-12-17-v561",
+   "id": "qisai-2026-12-18-v562",
    "enabled": true,
    "kind": "announcement",
    "sender": "AbyssSeek 渊索自研模型",
-   "title": "V5.61：非中文界面不再中英混杂 · 硬编码中文自动兜底英译",
-   "body": "本次更新：\n\n· 新增内置英译词典与视图树自动替换，非中文语言下设置页/弹窗里写死在代码中的中文自动显示英文，界面不再一半中文一半英文。\n· 语言选择列表只显示母语名称。",
+   "title": "V5.62：AbyssSeek-201M-v4c 已接入 · 官方下载入口重新开放",
+   "body": "本次更新：\n\n· 模型市场置顶 AbyssSeek-201M-v4c（约 388MB），官方下载入口已重新开放，可直接下载并使用。\n· 修复自研模型加载必失败：GGUF 头部架构名为自定义的 abyssseek，现加载前自动改写为等价架构，权重不动、大小不变。\n· 提示词自动适配模型训练格式（<|user|><|no_think|>…<|end|><|assistant|>），不再答非所问；同时认 <|end|> 等停止符。\n· 旧版 AbyssSeek-64M 保留为「旧版」条目。",
    "action": "去更新",
-   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.61"
+   "actionUrl": "https://github.com/ETQWFD/QISAI/releases/tag/v5.62"
   }
  ]
 }

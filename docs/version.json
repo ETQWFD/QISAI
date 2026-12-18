@@ -1,8 +1,8 @@
 {
-  "version": "5.61",
-  "tag": "v5.61",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.61/QISAI_V5.61.apk",
-  "notes": "QISAI V5.61：新增内置英译词典与视图树自动替换，非中文界面下设置页/弹窗里遗留的硬编码中文自动显示为英文，不再中英混杂；语言列表只显示母语名称。",
-  "sha256": "f560da1a3dc9a5d080980c2d360fc3fd8ff3b75f87082f4f2bf20c0282105c2d",
-  "size": 198657432
+  "version": "5.62",
+  "tag": "v5.62",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.62/QISAI_V5.62.apk",
+  "notes": "QISAI V5.62：接入渊索 AbyssSeek-201M-v4c，官方下载入口重新开放；修复自研模型因自定义架构名 abyssseek 导致加载必失败的问题，并让提示词自动适配模型训练格式（<|user|><|no_think|>…），不再答非所问。",
+  "sha256": "0f31a0f6e065f7fb22a77d0f3c97fc862c6fb3a64fe1803bbd6a6aba47150d1c",
+  "size": 194141936
 }
