@@ -1,8 +1,8 @@
 {
-  "version": "5.63",
-  "tag": "v5.63",
-  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.63/QISAI_V5.63.apk",
-  "notes": "QISAI V5.63：模型市场移除已下线的旧模型 AbyssSeek-64M（官方仓库文件已删除），只保留当前在售的 AbyssSeek-201M-v4c，下载入口保持开放。",
-  "sha256": "f35372bcbcf5959002f1479fb58466b3719317698d542650e8586e01ed97b4e2",
-  "size": 194141736
+  "version": "5.64",
+  "tag": "v5.64",
+  "apk": "https://github.com/ETQWFD/QISAI/releases/download/v5.64/QISAI_V5.64.apk",
+  "notes": "QISAI V5.64：本地模型提速——新增 AbyssSeek-201M-v4c Q4 量化版（126MB，输出与 F16 一致，读盘量降到 1/3）；上下文按模型真实长度申请；小模型加载前预热页缓存；新增首字/速度日志。",
+  "sha256": "bf07f0f369e514a3d8a89462e9bc2d165079133a2db6d0c8a64c67e37190a36a",
+  "size": 194142144
 }
